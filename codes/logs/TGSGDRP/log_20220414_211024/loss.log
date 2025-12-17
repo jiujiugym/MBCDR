@@ -1,0 +1,6 @@
+Step:0	{"loss": {"Test_loss": 4.8902907371521}, "step": 0}
+Step:1	{"loss": {"Test_loss": 2.8512959480285645}, "step": 1}
+Step:2	{"loss": {"Test_loss": 1.6171393394470215}, "step": 2}
+Step:3	{"loss": {"Test_loss": 1.0830285549163818}, "step": 3}
+Step:4	{"loss": {"Test_loss": 0.8618959784507751}, "step": 4}
+Step:5	{"loss": {"Test_loss": 0.7732219099998474}, "step": 5}

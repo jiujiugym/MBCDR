@@ -1,0 +1,1 @@
+{"hyper": {"seed": 42, "device": "cpu", "model": "TGSGCDR", "batch_size": 128, "lr": 0.001, "layer_drug": 3, "dim_drug": 128, "layer": 3, "output_dim": 256, "weight_decay": 1e-05, "dropout_ratio": 0.2, "epochs": 500, "patience": 15, "pretrain": 0, "weight_path": "", "mode": "test", "alph": 0.3, "beta": 0.3, "hidden_channels": 256, "output_channels": 100}}

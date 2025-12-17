@@ -1,0 +1,6 @@
+Step:0	{"metric": {"val": {"AUC": 0.5943739854902084}}, "step": 0}
+Step:1	{"metric": {"val": {"AUC": 0.5849700994042544}}, "step": 1}
+Step:2	{"metric": {"val": {"AUC": 0.5849529607397104}}, "step": 2}
+Step:3	{"metric": {"val": {"AUC": 0.5967730680286948}}, "step": 3}
+Step:4	{"metric": {"val": {"AUC": 0.5999163840911645}}, "step": 4}
+Step:5	{"metric": {"val": {"AUC": 0.5951981050208262}}, "step": 5}
